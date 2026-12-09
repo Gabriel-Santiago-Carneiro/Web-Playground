@@ -2,7 +2,7 @@
 
 Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva HTML, CSS e JavaScript em abas separadas, veja o resultado na hora e baixe tudo em um ZIP. Não há servidor nem instalação: o código roda e fica salvo no seu navegador.
 
-**Demonstração:** https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
+**Demonstração:** https://gabriel-santiago-carneiro.github.io/Web-Playground/
 
 ## ✨ Funcionalidades
 
