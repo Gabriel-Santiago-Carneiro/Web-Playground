@@ -115,43 +115,6 @@ O código é separado em camadas. Todos os arquivos de `js/` são scripts comuns
 
 > ⚠️ A ordem das tags `<script>` no `index.html` importa. Cada arquivo usa funções e variáveis dos anteriores. Ao adicionar um arquivo novo, mantenha a ordem em que os scripts já aparecem e coloque o novo no ponto certo. O `main.js` deve ser sempre o último.
 
-## 🚀 Como publicar no GitHub Pages
-
-O GitHub Pages gratuito só funciona em repositórios **públicos**.
-
-1. Crie um repositório no GitHub e deixe-o público.
-2. Envie o conteúdo do projeto para a raiz do repositório (`index.html` ao lado de `css/` e `js/`).
-3. Vá em **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**, branch `main` e pasta `/ (root)`.
-5. Salve e aguarde de 1 a 2 minutos. O site ficará em:
-
-   `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
-
-Se os arquivos estiverem dentro de uma subpasta (por exemplo, `web-playground/`), o endereço termina com o nome dessa pasta:
-
-`https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/web-playground/`
-
-Com Git:
-
-```bash
-git init
-git add .
-git commit -m "Web Playground"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-git push -u origin main
-```
-
-## 💻 Executar localmente
-
-Não há dependências nem etapa de build. Sirva a pasta com qualquer servidor estático:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois abra http://localhost:8000.
-
 ## 🧩 Dependências externas
 
 Carregadas por CDN quando necessário. Por isso algumas funções precisam de internet:
@@ -170,15 +133,3 @@ As bibliotecas da **Biblioteca de CDNs** (Tailwind, Bootstrap, Chart.js, Alpine.
 - A prévia é uma página isolada dentro do site, e alguns recursos do navegador podem se comportar de forma diferente de uma página aberta direto.
 - É um ambiente de estudo e testes, não uma ferramenta para publicar sites.
 
-## 🤝 Contribuindo
-
-Sugestões e correções são bem-vindas:
-
-1. Faça um fork do repositório.
-2. Crie uma branch: `git checkout -b minha-melhoria`.
-3. Faça o commit e envie: `git push origin minha-melhoria`.
-4. Abra um Pull Request descrevendo a mudança.
-
-## 📄 Licença
-
-Defina aqui a licença do projeto (por exemplo, MIT). Se ainda não escolheu, veja [choosealicense.com](https://choosealicense.com).
