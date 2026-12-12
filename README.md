@@ -21,6 +21,7 @@ Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva
 | SVG | `.svg` | Sim (exibido como imagem) |
 | Markdown | `.md` | Sim (exibido formatado) |
 | SCSS, XML, YAML | `.scss`, `.xml`, `.yaml` | Só edição e ZIP |
+| Texto | `.txt` | Só edição e ZIP |
 | PHP, Python (Flask), Node.js, SQL | `.php`, `.py`, `.js`, `.sql` | Só edição e ZIP |
 
   Os tipos que não rodam no navegador são editados normalmente e entram no ZIP, com um aviso no console.
@@ -47,7 +48,7 @@ Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva
 ### Projetos e arquivos
 
 - Salvar e abrir projetos no navegador.
-- Importar ZIP e adicionar imagens ao projeto.
+- **Arquivo › Importar ZIP…** abre um ZIP como novo projeto (substitui as abas atuais, com confirmação). Também dá para adicionar imagens ao projeto em **Projetos / Salvar**.
 - Compartilhar o projeto por código (`CW1`).
 - Modelos prontos: Landing Page responsiva, Formulário com validação, Lista de tarefas (To-Do) e Dashboard (CSS Grid).
 - Histórico de versões, para voltar a um estado anterior.
@@ -63,7 +64,7 @@ Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva
 
 - Tema automático (segue o aparelho), claro ou escuro, escolhido manualmente.
 - Layout responsivo, que funciona no celular e no computador.
-- Menus Arquivo, Editar, Ferramentas e Executar.
+- Menus Arquivo (criar, salvar, importar e exportar ZIP, fechar abas), Editar (formatar, buscar, histórico), Exibir (agrupar abas por tipo, fonte, quebra de linha), Filtrar (tipos de arquivo, seleção múltipla), Ferramentas e Executar. O campo **Buscar aba…** ao lado dos menus filtra as abas pelo nome (Enter abre a primeira, Esc limpa).
 
 ## ⌨️ Atalhos de teclado
 
@@ -129,7 +130,7 @@ As bibliotecas da **Biblioteca de CDNs** (Tailwind, Bootstrap, Chart.js, Alpine.
 ## ⚠️ Limitações e observações
 
 - Tudo fica no navegador. Limpar os dados do site apaga os projetos salvos, as versões e as preferências. Use **Exportar ZIP** para guardar o trabalho.
-- PHP, Python, Node.js e SQL não rodam aqui: são só editados e exportados no ZIP.
+- Texto (`.txt`), PHP, Python, Node.js e SQL não rodam aqui: são só editados e exportados no ZIP.
 - A prévia é uma página isolada dentro do site, e alguns recursos do navegador podem se comportar de forma diferente de uma página aberta direto.
 - É um ambiente de estudo e testes, não uma ferramenta para publicar sites.
 

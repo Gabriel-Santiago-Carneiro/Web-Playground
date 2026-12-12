@@ -9,12 +9,13 @@ md:{nome:"Markdown",ext:"md",cor:"#9c4fc7",ini:'# Título\n\nUm texto com **negr
 py:{nome:"Python (Flask)",ext:"py",cor:"#3776ab",ini:'from flask import Flask, jsonify\n\napp = Flask(__name__)\n\n\n@app.route("/")\ndef inicio():\n    return "Olá, mundo!"\n\n\n@app.route("/api/ola/<nome>")\ndef ola(nome):\n    return jsonify(mensagem=f"Olá, {nome}!")\n\n\nif __name__ == "__main__":\n    app.run(debug=True)\n'},
 node:{nome:"Node.js",ext:"js",cor:"#5fa04e",ini:'const http = require("http");\n\nconst servidor = http.createServer((req, res) => {\n  res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });\n  res.end("Olá, mundo!");\n});\n\nservidor.listen(3000, () => {\n  console.log("Servidor em http://localhost:3000");\n});\n'},
 scss:{nome:"SCSS",ext:"scss",cor:"#cd6799",ini:'$cor: #cd6799;\n\n.cartao {\n  padding: 16px;\n  border: 1px solid $cor;\n\n  &:hover {\n    background: lighten($cor, 35%);\n  }\n\n  h2 {\n    color: $cor;\n  }\n}\n'},
+txt:{nome:"Texto",ext:"txt",cor:"#9aa4b2",ini:""},
 svg:{nome:"SVG",ext:"svg",cor:"#ffb13b",ini:'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">\n  <circle cx="100" cy="100" r="80" fill="#38c4bb" />\n  <rect x="60" y="60" width="80" height="80" rx="12" fill="#ffffff" opacity="0.85" />\n  <text x="100" y="108" font-size="22" text-anchor="middle" fill="#17202a">SVG</text>\n</svg>\n'},
 xml:{nome:"XML",ext:"xml",cor:"#0b8fa8",ini:'<?xml version="1.0" encoding="UTF-8"?>\n<biblioteca>\n  <livro id="1">\n    <titulo>Dom Casmurro</titulo>\n    <autor>Machado de Assis</autor>\n  </livro>\n</biblioteca>\n'},
 yaml:{nome:"YAML",ext:"yaml",cor:"#d64045",ini:'nome: meu-projeto\nversao: 1.0\nativo: true\ntags:\n  - web\n  - exemplo\nservidor:\n  host: localhost\n  porta: 3000\n'},
 sql:{nome:"SQL",ext:"sql",cor:"#4479a1",ini:'CREATE TABLE usuarios (\n  id SERIAL PRIMARY KEY,\n  nome TEXT NOT NULL,\n  email TEXT UNIQUE\n);\n\nINSERT INTO usuarios (nome, email)\nVALUES (\'Ana\', \'ana@exemplo.com\');\n\nSELECT * FROM usuarios\nWHERE nome LIKE \'A%\'\nORDER BY nome;\n'}
 };
-var BASES={html:"index",css:"style",js:"script",ts:"main",json:"dados",php:"servidor",md:"leia-me",py:"app",node:"server",scss:"estilo",svg:"imagem",xml:"dados",yaml:"config",sql:"consulta"};
+var BASES={html:"index",css:"style",js:"script",ts:"main",json:"dados",php:"servidor",md:"leia-me",txt:"nota",py:"app",node:"server",scss:"estilo",svg:"imagem",xml:"dados",yaml:"config",sql:"consulta"};
 var KEY="compilador-web-v1";
 var st={abas:[],ativa:null,n:1};
 try{var r=localStorage.getItem(KEY);if(r){var p=JSON.parse(r);if(p&&Array.isArray(p.abas)){st=p;}}}catch(e){}

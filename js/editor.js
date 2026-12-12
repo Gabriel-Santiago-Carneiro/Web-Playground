@@ -181,7 +181,7 @@ function render(){titulo();renderAbas();renderEditor();if(!$("sr").hidden)contar
 $("nova").onclick=function(){
   var g=document.createElement("div");g.className="types";var fechar;
   Object.keys(TIPOS).forEach(function(k){
-    var b=document.createElement("button");b.style.setProperty("--c",TIPOS[k].cor);b.textContent=TIPOS[k].nome;
+    var b=document.createElement("button");b.style.setProperty("--c",TIPOS[k].cor);b.textContent=(k==="md"||k==="txt")?TIPOS[k].nome+" (."+TIPOS[k].ext+")":TIPOS[k].nome;
     b.onclick=function(){fechar();criar(k);};g.appendChild(b);
   });
   fechar=dialogo({titulo:"Nova aba",texto:"Escolha o tipo de arquivo.",corpo:g});

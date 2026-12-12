@@ -14,20 +14,35 @@
       <div class="mn"><button class="btn mt" aria-haspopup="true" aria-expanded="false">Arquivo</button>
         <div class="md" role="menu">
           <button id="nova" role="menuitem" title="Nova aba (Alt+N)">+ Nova aba<span class="kb">Alt+N</span></button>
-          <button id="proj" role="menuitem" title="Projetos: salvar, abrir, importar ZIP, imagens e código">Projetos / Salvar<span class="kb">Ctrl+S</span></button>
           <button id="mod" role="menuitem">Modelos de projeto</button>
+          <hr>
+          <button id="proj" role="menuitem" title="Projetos: salvar, abrir, importar ZIP, imagens e código">Projetos / Salvar<span class="kb">Ctrl+S</span></button>
+          <button id="impzip" role="menuitem" title="Importar um ZIP como novo projeto (substitui as abas atuais)">Importar ZIP…</button>
           <hr>
           <button id="zip" role="menuitem" title="Baixar todas as abas em um ZIP">Exportar ZIP</button>
           <button id="exh" role="menuitem" title="HTML com CSS, JS e imagens embutidos">Exportar HTML único (.html)</button>
+          <hr>
+          <button id="fchjn" role="menuitem" title="Fecha todas as abas do editor">Fechar todas as abas do editor</button>
         </div></div>
       <div class="mn"><button class="btn mt" aria-haspopup="true" aria-expanded="false">Editar</button>
         <div class="md" role="menu">
           <button id="fmt" role="menuitem" title="Formatar o código (Alt+L)">Formatar código<span class="kb">Alt+L</span></button>
           <button id="busc" role="menuitem" title="Buscar e substituir (Alt+F)">Buscar e substituir<span class="kb">Alt+F</span></button>
           <button id="hist" role="menuitem">Histórico de versões</button>
+        </div></div>
+      <div class="mn"><button class="btn mt" aria-haspopup="true" aria-expanded="false">Exibir</button>
+        <div class="md" role="menu">
+          <button id="m-grp" role="menuitem" title="Reordena as abas agrupando-as por tipo de arquivo">Agrupar por tipo</button>
           <hr>
           <div class="rw">Tamanho da fonte<span><button id="fz-m" data-keep aria-label="Diminuir fonte">−</button><b id="fz-v"></b><button id="fz-p" data-keep aria-label="Aumentar fonte">+</button></span></div>
           <button id="wr" data-keep role="menuitemcheckbox" aria-checked="false">Quebra de linha</button>
+        </div></div>
+      <div class="mn"><button class="btn mt" id="flt-t" aria-haspopup="true" aria-expanded="false" title="Filtrar as abas por tipo de arquivo">Filtrar</button>
+        <div class="md" role="menu">
+          <div class="fh">Mostrar só os tipos:</div>
+          <div id="flt-l"></div>
+          <hr>
+          <button id="flt-x" data-keep role="menuitem">Limpar filtro</button>
         </div></div>
       <div class="mn"><button class="btn mt" aria-haspopup="true" aria-expanded="false">Ferramentas</button>
         <div class="md" role="menu">
@@ -42,6 +57,7 @@
           <label>Atraso <select id="atraso" aria-label="Atraso da execução automática"><option value="300">300 ms</option><option value="600">600 ms</option><option value="1000">1000 ms</option></select></label>
         </div></div>
     </nav>
+    <input type="search" class="fq" id="busca-aba" placeholder="Buscar aba…" aria-label="Pesquisar abas pelo nome" title="Pesquisar abas pelo nome (Enter abre a primeira; Esc limpa)" autocomplete="off" autocapitalize="off" spellcheck="false">
     <button class="btn" id="tema" aria-label="Tema">◐</button>
     <button class="btn pri" id="run" title="Atalho: Ctrl+Enter" aria-label="Executar">▶<span class="rl"> Executar</span><span class="kb">Ctrl+Enter</span></button>
   </header>

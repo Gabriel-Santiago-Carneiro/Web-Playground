@@ -1,5 +1,5 @@
 var PK="compilador-projetos",IMK="compilador-web-img",fechaProj=null;
-var EXT={html:"html",htm:"html",css:"css",js:"js",mjs:"js",ts:"ts",json:"json",php:"php",md:"md",py:"py",scss:"scss",svg:"svg",xml:"xml",yaml:"yaml",yml:"yaml",sql:"sql"};
+var EXT={html:"html",htm:"html",css:"css",js:"js",mjs:"js",ts:"ts",json:"json",php:"php",md:"md",txt:"txt",py:"py",scss:"scss",svg:"svg",xml:"xml",yaml:"yaml",yml:"yaml",sql:"sql"};
 var MIME={png:"image/png",jpg:"image/jpeg",jpeg:"image/jpeg",gif:"image/gif",webp:"image/webp",bmp:"image/bmp",ico:"image/x-icon",avif:"image/avif",svg:"image/svg+xml"};
 var IMX=/\.(png|jpe?g|gif|webp|bmp|ico|avif)$/i;
 function msg(ti,tx){dialogo({titulo:ti,texto:tx,ok:"Entendi",aoOk:function(){}});}
@@ -169,3 +169,5 @@ document.addEventListener("keydown",function(e){
   if((e.ctrlKey||e.metaKey)&&!e.altKey&&e.code==="KeyS"){e.preventDefault();if(!document.querySelector(".bk"))salvarProj(st.proj);}
   else if(e.altKey&&!e.ctrlKey&&!e.metaKey&&e.code==="KeyN"){e.preventDefault();if(!document.querySelector(".bk"))$("nova").click();}
 });
+
+$("impzip").onclick=function(){escolher(".zip,application/zip,application/x-zip-compressed",false,function(f){importarZip(f[0]);});};

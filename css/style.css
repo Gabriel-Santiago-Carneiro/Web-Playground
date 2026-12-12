@@ -228,6 +228,13 @@ iframe{flex:1;min-height:0;border:0;background:#fff;width:100%}
 .mn.open .md{display:block}
 .md button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;border:0;background:none;padding:7px 10px;border-radius:4px;text-align:left;font-size:12.5px}
 .md button:hover{background:var(--sel)}
+.md button:disabled{opacity:.45;cursor:default}
+.md button:disabled:hover{background:none}
+.fq{width:170px;min-height:0;padding:4px 9px;border:1px solid var(--line2);border-radius:4px;background:var(--deep);color:var(--ink);font:inherit;font-size:12.5px}
+.fq:focus{outline:none;border-color:var(--accent)}
+.fh{padding:6px 10px 2px;color:var(--mute);font-size:12px}
+.md label small{color:var(--mute)}
+.fvazio{align-self:center;padding:0 12px;color:var(--mute);font-size:12px;white-space:nowrap}
 .md hr{border:0;border-top:1px solid var(--line);margin:4px 0}
 .md .rw,.md label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 10px;font-size:12.5px;color:var(--ink);cursor:default}
 .md .rw span{display:flex;align-items:center;gap:6px}
@@ -235,11 +242,15 @@ iframe{flex:1;min-height:0;border:0;background:#fff;width:100%}
 .md select{padding:3px 6px;border:1px solid var(--line2);border-radius:4px;background:var(--deep);color:var(--ink);font:inherit}
 @media (max-width:819px){
   h1{display:none}
-  header{flex-wrap:nowrap}
   .mb{flex:1;min-width:0}
   .mn{position:static}
   .md{position:fixed;left:8px;right:8px;min-width:0;max-height:70vh;overflow:auto}
   .mt{padding:5px 7px}
+  header{flex-wrap:wrap}
+  .mb{overflow-x:auto;scrollbar-width:none}
+  .mb::-webkit-scrollbar{display:none}
+  .mt{white-space:nowrap}
+  .fq{order:5;flex:1 1 100%;width:auto}
 }
 @media (max-width:560px){.rl{display:none}.sbp,#sb-ms{display:none}.sb{gap:10px}}
 
@@ -252,3 +263,7 @@ iframe{flex:1;min-height:0;border:0;background:#fff;width:100%}
 .sb .bad{color:var(--danger);font-weight:600}
 .sb .wrn{color:var(--warn);font-weight:600}
 .sb .sbr{margin-left:auto}
+
+.btn.on{background:var(--sel);border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:default}
+

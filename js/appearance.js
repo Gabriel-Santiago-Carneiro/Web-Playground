@@ -20,6 +20,6 @@ $("tema").onclick=function(){
   var ordem=aparelhoEscuro()?["auto","claro","escuro"]:["auto","escuro","claro"];
   tema=ordem[(ordem.indexOf(tema)+1)%3];
   try{if(tema==="auto")localStorage.removeItem(TK);else localStorage.setItem(TK,tema);}catch(e){}
-  aplicarTema();
+aplicarTema();
 };
 aplicarTema();
