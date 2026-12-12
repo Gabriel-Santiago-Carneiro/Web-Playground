@@ -6,7 +6,7 @@ function msg(ti,tx){dialogo({titulo:ti,texto:tx,ok:"Entendi",aoOk:function(){}})
 function toast(t){var d=document.createElement("div");d.className="toast";d.setAttribute("role","status");d.textContent=t;document.body.appendChild(d);setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d);},2200);}
 function titulo(){var h=document.querySelector("h1");if(h)h.textContent="Web Playground"+(st.proj?" · "+st.proj:"");var sb=document.getElementById("sb-proj");if(sb)sb.textContent=st.proj||"sessão_local";}
 function gravar(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}}
-function salvarImg(){return gravar(IMK,IM);}
+function salvarImg(){sujo=true;return true;}
 function lerProj(){try{var o=JSON.parse(localStorage.getItem(PK)||"{}");return o&&typeof o==="object"&&!Array.isArray(o)?o:{};}catch(e){return {};}}
 function b64s(u){var s="",i;for(i=0;i<u.length;i+=8192)s+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(s);}
 function b64u(u){return b64s(u).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
@@ -18,7 +18,7 @@ function comImgs(b){
   return b;
 }
 function abrirDlg(o){var f=dialogo(o),d=o.corpo.parentNode;d.classList.add("w");if(!o.ok)d.querySelector(".acts .btn").textContent="Fechar";return f;}
-function confirmarSubst(tx,fn){dialogo({titulo:"Substituir o projeto atual?",texto:tx+" As abas atuais serão substituídas; salve antes se quiser guardá-las.",ok:"Substituir",perigo:true,aoOk:function(){if(fechaProj)fechaProj();snapshot("antes de substituir");fn();}});}
+function confirmarSubst(tx,fn){dialogo({titulo:"Substituir o projeto atual?",texto:tx+" As abas atuais serão substituídas; salve antes se quiser guardá-las.",ok:"Substituir",perigo:true,aoOk:function(){if(fechaProj)fechaProj();fn();}});}
 function aplicar(abas,imgs,nome){
   abas=(abas||[]).filter(function(x){return x&&TIPOS[x.tipo]&&typeof x.nome==="string"&&typeof x.cod==="string";}).slice(0,200);
   imgs=(imgs||[]).filter(function(m){return m&&typeof m.nome==="string"&&/^data:image\/[\w.+-]+;base64,[A-Za-z0-9+\/=]+$/.test(m.url||"");}).slice(0,100);

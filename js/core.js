@@ -19,7 +19,9 @@ var BASES={html:"index",css:"style",js:"script",ts:"main",json:"dados",php:"serv
 var KEY="compilador-web-v1";
 var st={abas:[],ativa:null,n:1};
 try{var r=localStorage.getItem(KEY);if(r){var p=JSON.parse(r);if(p&&Array.isArray(p.abas)){st=p;}}}catch(e){}
-function salvar(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}agSnap();}
+var sujo=false;
+function salvar(){sujo=true;}
+window.addEventListener("beforeunload",function(e){if(sujo){e.preventDefault();e.returnValue="";}});
 function $(i){return document.getElementById(i);}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
 function ativa(){for(var i=0;i<st.abas.length;i++)if(st.abas[i].id===st.ativa)return st.abas[i];return null;}

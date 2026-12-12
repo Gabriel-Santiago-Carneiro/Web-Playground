@@ -29,7 +29,7 @@ var nE=0,nW=0,t0=0,pend=null;
 function estado(s){$("sb-st").textContent=s;}
 function cont(){$("sb-er").textContent=nE+(nE===1?" erro":" erros");$("sb-wr").textContent=nW+(nW===1?" aviso":" avisos");$("sb-er").className=nE?"bad":"";$("sb-wr").className=nW?"wrn":"";}
 function posSb(ta,a){var ls=ta.value.slice(0,ta.selectionStart).split("\n");$("sb-pos").textContent="Ln "+ls.length+", Col "+(ls[ls.length-1].length+1);$("sb-tab").textContent=a.nome;}
-function iniExec(){t0=performance.now();estado("Executando…");ERR={};if(ED)ED.err(0);snapshot("execução");}
+function iniExec(){t0=performance.now();estado("Executando…");ERR={};if(ED)ED.err(0);}
 $("fr").addEventListener("load",function(){
   if(!t0)return;
   $("sb-ms").textContent=Math.round(performance.now()-t0)+" ms";t0=0;estado(nE?"Erro":"Concluído");

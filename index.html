@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Web Playground — Editor HTML/CSS/JS</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 <div class="app" id="app" data-v="ed">
@@ -28,6 +28,7 @@
         <div class="md" role="menu">
           <button id="fmt" role="menuitem" title="Formatar o código (Alt+L)">Formatar código<span class="kb">Alt+L</span></button>
           <button id="busc" role="menuitem" title="Buscar e substituir (Alt+F)">Buscar e substituir<span class="kb">Alt+F</span></button>
+          <button id="savh" role="menuitem" title="Salva o conteúdo atual no navegador e adiciona ao histórico">Salvar no histórico</button>
           <button id="hist" role="menuitem">Histórico de versões</button>
         </div></div>
       <div class="mn"><button class="btn mt" aria-haspopup="true" aria-expanded="false">Exibir</button>
@@ -91,7 +92,7 @@
         <button class="t" id="fs" title="Tela cheia (Esc sai)">⛶</button>
         <button class="btn" id="limpar" hidden>Limpar</button>
       </div>
-      <div class="pane on" id="pp"><div class="vazio" id="vz">Toque em Executar para ver a página aqui.</div><iframe id="fr" sandbox="allow-scripts" title="Página" hidden></iframe></div>
+      <div class="pane on" id="pp"><div class="vazio" id="vz">Toque em Executar para ver a página aqui.</div><iframe id="fr" sandbox="allow-scripts allow-forms allow-modals" title="Página" hidden></iframe></div>
       <div class="pane" id="pc"><pre class="con" id="con"></pre>
       <div class="cin"><input type="text" id="ci" placeholder="JavaScript na página (Enter)" aria-label="Executar JavaScript na página" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="btn" id="cb">Rodar</button></div></div>
     </section>
@@ -105,22 +106,22 @@
     <span class="sbr"><span id="sb-tab">—</span> · <b id="sb-pos"></b></span>
   </footer>
 </div>
-<script src="js/core.js"></script>
-<script src="js/tabs.js"></script>
-<script src="js/syntax-highlight.js"></script>
-<script src="js/editor.js"></script>
-<script src="js/preview.js"></script>
-<script src="js/zip.js"></script>
-<script src="js/formatter.js"></script>
-<script src="js/search.js"></script>
-<script src="js/preview-tools.js"></script>
-<script src="js/projects.js"></script>
-<script src="js/appearance.js"></script>
-<script src="js/extras.js"></script>
-<script src="js/history.js"></script>
-<script src="js/templates.js"></script>
-<script src="js/cdn-library.js"></script>
-<script src="js/a11y.js"></script>
-<script src="js/main.js"></script>
+<script src="js/core.js?v=2"></script>
+<script src="js/tabs.js?v=2"></script>
+<script src="js/syntax-highlight.js?v=2"></script>
+<script src="js/editor.js?v=2"></script>
+<script src="js/preview.js?v=2"></script>
+<script src="js/zip.js?v=2"></script>
+<script src="js/formatter.js?v=2"></script>
+<script src="js/search.js?v=2"></script>
+<script src="js/preview-tools.js?v=2"></script>
+<script src="js/projects.js?v=2"></script>
+<script src="js/appearance.js?v=2"></script>
+<script src="js/extras.js?v=2"></script>
+<script src="js/history.js?v=2"></script>
+<script src="js/templates.js?v=2"></script>
+<script src="js/cdn-library.js?v=2"></script>
+<script src="js/a11y.js?v=2"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # 🌐 Web Playground
 
-Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva HTML, CSS e JavaScript em abas separadas, veja o resultado na hora e baixe tudo em um ZIP. Não há servidor nem instalação: o código roda e fica salvo no seu navegador.
+Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva HTML, CSS e JavaScript em abas separadas, veja o resultado na hora e baixe tudo em um ZIP. Não há servidor nem instalação: o código roda no seu navegador e só é salvo quando você pede.
 
 **Demonstração:** https://projetossantiago.github.io/Web-Playground/
 
@@ -51,7 +51,7 @@ Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva
 - **Arquivo › Importar ZIP…** abre um ZIP como novo projeto (substitui as abas atuais, com confirmação). Também dá para adicionar imagens ao projeto em **Projetos / Salvar**.
 - Compartilhar o projeto por código (`CW1`).
 - Modelos prontos: Landing Page responsiva, Formulário com validação, Lista de tarefas (To-Do) e Dashboard (CSS Grid).
-- Histórico de versões, para voltar a um estado anterior.
+- **Editar › Salvar no histórico** guarda o conteúdo atual no navegador e cria uma versão no **Histórico**. Nada é salvo automaticamente.
 - Exportar todas as abas em um ZIP, com cada aba no arquivo da respectiva linguagem.
 - Exportar um HTML único, com CSS, JS e imagens embutidos.
 
@@ -64,7 +64,7 @@ Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva
 
 - Tema automático (segue o aparelho), claro ou escuro, escolhido manualmente.
 - Layout responsivo, que funciona no celular e no computador.
-- Menus Arquivo (criar, salvar, importar e exportar ZIP, fechar abas), Editar (formatar, buscar, histórico), Exibir (agrupar abas por tipo, fonte, quebra de linha), Filtrar (tipos de arquivo, seleção múltipla), Ferramentas e Executar. O campo **Buscar aba…** ao lado dos menus filtra as abas pelo nome (Enter abre a primeira, Esc limpa).
+- Menus Arquivo (criar, salvar, importar e exportar ZIP, fechar abas), Editar (formatar, buscar, salvar no histórico, histórico), Exibir (agrupar abas por tipo, fonte, quebra de linha), Filtrar (tipos de arquivo, seleção múltipla), Ferramentas e Executar. O campo **Buscar aba…** ao lado dos menus filtra as abas pelo nome (Enter abre a primeira, Esc limpa).
 
 ## ⌨️ Atalhos de teclado
 
