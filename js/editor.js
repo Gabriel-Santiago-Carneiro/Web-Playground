@@ -62,7 +62,7 @@ SN.sql=[["select","SELECT § FROM tabela;"],["select-where","SELECT * FROM § WH
 ["join","INNER JOIN § ON a.id = b.id"],["left-join","LEFT JOIN § ON a.id = b.id"],["group-by","GROUP BY §"],["order-by","ORDER BY § DESC"],["limit","LIMIT §"],
 ["count","COUNT(§)"],["like","LIKE '%§%'"],["index","CREATE INDEX § ON tabela (coluna);"],["primary-key","id SERIAL PRIMARY KEY"],["case","CASE WHEN § THEN '' ELSE '' END"]];
 
-var tapT=0,tapId=null,H={},scH=null,ED=null,quieto=false,IM=[];try{IM=JSON.parse(localStorage.getItem("compilador-web-img")||"[]");if(!Array.isArray(IM))IM=[];}catch(e){IM=[];}
+var tapT=0,tapId=null,H={},scH=null,ED=null,quieto=false,IM=[];try{IM=JSON.parse(localStorage.getItem("compilador-web-img-salvo")||"[]");if(!Array.isArray(IM))IM=[];}catch(e){IM=[];}
 function hist(a){return H[a.id]||(H[a.id]={p:[{v:a.cod,s:0,e:0}],i:0,t:0});}
 function renderEditor(){
   ED=null;var ed=$("ed");ed.innerHTML="";var a=ativa();
@@ -182,7 +182,7 @@ $("nova").onclick=function(){
   var g=document.createElement("div");g.className="types";var fechar;
   Object.keys(TIPOS).forEach(function(k){
     var b=document.createElement("button");b.style.setProperty("--c",TIPOS[k].cor);b.textContent=(k==="md"||k==="txt")?TIPOS[k].nome+" (."+TIPOS[k].ext+")":TIPOS[k].nome;
-    b.onclick=function(){fechar();criar(k);};g.appendChild(b);
+    b.onclick=function(){fechar();pedirNome(k);};g.appendChild(b);
   });
   fechar=dialogo({titulo:"Nova aba",texto:"Escolha o tipo de arquivo.",corpo:g});
 };

@@ -8,7 +8,7 @@ Editor online para praticar desenvolvimento web, no estilo do OnlineGDB. Escreva
 
 ### Abas e linguagens
 
-- Abas ilimitadas, com opção de renomear e excluir. Ao abrir pela primeira vez, vêm prontas uma aba HTML, uma CSS e uma JS.
+- Abas ilimitadas, com nome escolhido na criação e opção de renomear e excluir. Ao abrir pela primeira vez, vêm prontas uma aba HTML, uma CSS e uma JS.
 - 14 tipos de arquivo:
 
 | Tipo | Extensão | Roda no navegador |

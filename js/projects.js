@@ -1,4 +1,4 @@
-var PK="compilador-projetos",IMK="compilador-web-img",fechaProj=null;
+var PK="compilador-projetos",IMK="compilador-web-img-salvo",fechaProj=null;
 var EXT={html:"html",htm:"html",css:"css",js:"js",mjs:"js",ts:"ts",json:"json",php:"php",md:"md",txt:"txt",py:"py",scss:"scss",svg:"svg",xml:"xml",yaml:"yaml",yml:"yaml",sql:"sql"};
 var MIME={png:"image/png",jpg:"image/jpeg",jpeg:"image/jpeg",gif:"image/gif",webp:"image/webp",bmp:"image/bmp",ico:"image/x-icon",avif:"image/avif",svg:"image/svg+xml"};
 var IMX=/\.(png|jpe?g|gif|webp|bmp|ico|avif)$/i;

@@ -1,7 +1,18 @@
 function nomeNovo(t){var n=0;st.abas.forEach(function(a){if(a.tipo===t)n++;});
   var base=BASES[t]||"arquivo";
   return base+(n?n+1:"")+"."+TIPOS[t].ext;}
-function criar(t){var id="a"+(st.n++);st.abas.push({id:id,tipo:t,nome:nomeNovo(t),cod:TIPOS[t].ini});st.ativa=id;salvar();render();vista("ed");}
+function criar(t,nome){var id="a"+(st.n++);st.abas.push({id:id,tipo:t,nome:nome||nomeNovo(t),cod:TIPOS[t].ini});st.ativa=id;salvar();render();vista("ed");}
+function pedirNome(t){
+  dialogo({titulo:"Nome do arquivo",texto:TIPOS[t].nome+": a extensão ."+TIPOS[t].ext+" é adicionada se faltar.",campo:nomeNovo(t),ok:"Criar",aoOk:function(v){
+    var ext="."+TIPOS[t].ext,n=(v||"").trim().replace(/[\\\/:*?"<>|]/g,"_");
+    if(!n||n.toLowerCase()===ext){criar(t);return;}
+    if(n.slice(-ext.length).toLowerCase()!==ext)n+=ext;
+    n=n.slice(0,-ext.length).slice(0,40-ext.length)+ext;
+    if(st.abas.some(function(a){return a.nome.toLowerCase()===n.toLowerCase();})){toast("Já existe uma aba com o nome "+n);pedirNome(t);return;}
+    criar(t,n);
+  }});
+  var i=document.querySelector(".bk input");if(i){var p=i.value.lastIndexOf(".");i.setSelectionRange(0,p<0?i.value.length:p);}
+}
 var FQ="",FT={};
 function filtroAtivo(){return !!FQ||Object.keys(FT).length>0;}
 function passaFiltro(a){

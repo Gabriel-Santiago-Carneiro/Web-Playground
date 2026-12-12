@@ -16,9 +16,9 @@ yaml:{nome:"YAML",ext:"yaml",cor:"#d64045",ini:'nome: meu-projeto\nversao: 1.0\n
 sql:{nome:"SQL",ext:"sql",cor:"#4479a1",ini:'CREATE TABLE usuarios (\n  id SERIAL PRIMARY KEY,\n  nome TEXT NOT NULL,\n  email TEXT UNIQUE\n);\n\nINSERT INTO usuarios (nome, email)\nVALUES (\'Ana\', \'ana@exemplo.com\');\n\nSELECT * FROM usuarios\nWHERE nome LIKE \'A%\'\nORDER BY nome;\n'}
 };
 var BASES={html:"index",css:"style",js:"script",ts:"main",json:"dados",php:"servidor",md:"leia-me",txt:"nota",py:"app",node:"server",scss:"estilo",svg:"imagem",xml:"dados",yaml:"config",sql:"consulta"};
-var KEY="compilador-web-v1";
+var KEY="compilador-web-salvo",temSalvo=false;
 var st={abas:[],ativa:null,n:1};
-try{var r=localStorage.getItem(KEY);if(r){var p=JSON.parse(r);if(p&&Array.isArray(p.abas)){st=p;}}}catch(e){}
+try{var r=localStorage.getItem(KEY);if(r){var p=JSON.parse(r);if(p&&Array.isArray(p.abas)){st=p;temSalvo=true;}}}catch(e){}
 var sujo=false;
 function salvar(){sujo=true;}
 window.addEventListener("beforeunload",function(e){if(sujo){e.preventDefault();e.returnValue="";}});
